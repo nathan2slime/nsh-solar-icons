@@ -14,6 +14,8 @@ nsh add github:nathan2slime/nsh-solar-icons
 
 The repository name is `nsh-solar-icons`. The module name is **`icon-solar`**. The module declares `nsh-icon` as a dependency for rendering.
 
+All Rust modules in the app must resolve to the same `nsh-core` version as the NSH CLI. In particular, an NSH 0.10.1 app can otherwise pick up `nsh-core` 0.11.x through `icon-solar` or `nsh-icon` and fail to build with a `Registry` type mismatch. The module's `Cargo.lock` does not control an app's generated build; resolve the app's Rust dependencies to a single `nsh-core` version, or upgrade the CLI and run `nsh update` from the app root.
+
 ## TSX
 
 ```tsx
