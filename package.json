@@ -1,0 +1,10 @@
+{
+  "name": "nsh-solar-icons",
+  "private": true,
+  "scripts": {
+    "generate": "node scripts/generate.mjs"
+  },
+  "devDependencies": {
+    "@solar-icons/static": "2.8.0"
+  }
+}

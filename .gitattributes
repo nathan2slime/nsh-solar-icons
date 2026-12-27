@@ -1,0 +1,3 @@
+* text=auto eol=lf
+vendor/icons.json -diff linguist-vendored
+tsx/generated.ts -diff linguist-generated
