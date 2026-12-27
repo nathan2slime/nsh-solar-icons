@@ -9,7 +9,8 @@ publish = false
 build = "build.rs"
 
 [dependencies]
-nsh-core = { version = "0.10.1", features = ["declarations"] }
+# Native modules must share the app's nsh-core, including across 0.x minor versions.
+nsh-core = { version = ">=0.10.1", features = ["declarations"] }
 nsh-icon = "0.2.5"
 
 [build-dependencies]
