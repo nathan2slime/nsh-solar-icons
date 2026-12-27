@@ -6,7 +6,7 @@ Use [Solar Icons](https://www.figma.com/community/file/1166831539721848736) in N
 
 ## Install
 
-From the root of an NSH 0.10 project, run:
+From the root of an NSH 0.10.1 or newer project, run:
 
 ```sh
 nsh add github:nathan2slime/nsh-solar-icons

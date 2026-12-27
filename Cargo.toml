@@ -9,7 +9,7 @@ publish = false
 build = "build.rs"
 
 [dependencies]
-nsh-core = { version = "0.10.0", features = ["declarations"] }
+nsh-core = { version = "0.10.1", features = ["declarations"] }
 nsh-icon = "0.2.5"
 
 [build-dependencies]
